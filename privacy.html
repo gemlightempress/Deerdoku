@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="style.css">
 <script>
   /* Inside the game's page viewer: hide the site header/footer and show the Home button. */
-  if (window.self !== window.top) document.documentElement.classList.add('embedded');
+  if (window.self !== window.top || /[?&]app=1/.test(location.search)) document.documentElement.classList.add('embedded');
 </script>
 </head>
 <body>
@@ -21,7 +21,7 @@
     <header class="site">
       <a href="index.html" class="brand">
         <img class="brand-mark" src="../assets/icon-192.png" alt="Deerdoku: Brain Puzzle Games icon">
-        <span class="brand-name">Deerdoku</span>
+        <span class="brand-name">Deerdoku: Brain Puzzle Games</span>
       </a>
       <nav class="site" aria-label="Legal pages">
       <a href="about.html">About</a>
@@ -34,8 +34,8 @@
     <section class="hero">
       <div class="eyebrow"><span class="tile"></span> Legal</div>
       <h1>Privacy Policy</h1>
-      <p class="lede">What Deerdoku collects, why, and what choices you have about it.</p>
-      <p class="meta">Last updated: October 22, 2026</p>
+      <p class="lede">What Deerdoku: Brain Puzzle Games collects, why, and what choices you have about it.</p>
+      <p class="meta">Last updated: November 2026</p>
     </section>
   </div>
 </div>
@@ -54,47 +54,73 @@
     <p>The game stores certain game-related information on your device, including:</p>
     <ul>
       <li>Your Deer Crystals</li>
-      <li>Hints</li>
+      <li>Boosters</li>
+      <li>Today&rsquo;s Forest Quest progress</li>
       <li>Level progress and stars</li>
       <li>Achievements</li>
       <li>Daily reward streak</li>
       <li>The display name you choose</li>
-      <li>Sound, music, vibration, and accessibility settings</li>
+      <li>If you are signed in to Google Play Games: a copy of your Play Games display name and profile picture, used for your in-game profile</li>
+      <li>Whether you have completed (or skipped) the first-time tutorial</li>
+      <li>Sound, music, vibration and reminder settings</li>
     </ul>
 
     <h3>Google Play Games Sign-In</h3>
-    <p>When you first open the game, it offers you the option to sign in with the Google account on your device.</p>
+    <p>The game uses Google Play Games Services. Signing in is optional, and the game is fully playable without it.</p>
+    <ul>
+      <li>If you have already signed in to this game with Google Play Games, Google signs you in automatically in the background when the game starts. Google may show its own brief &ldquo;Welcome&rdquo; banner.</li>
+      <li>If you have not signed in yet, Google Play Games&rsquo; own sign-in may open once when you start the game. You can sign in, or close it to play as a guest.</li>
+      <li>You can sign in at any time by tapping <strong>&ldquo;Tap to sign in with Google Play Games&rdquo;</strong> on your profile in Settings.</li>
+    </ul>
     <p>If you sign in, Google Play Games Services provides your:</p>
     <ul>
       <li>Player ID</li>
       <li>Display name</li>
       <li>Profile picture</li>
     </ul>
-    <p>These may appear on your profile in Settings. Signing in also allows your game progress to be backed up using Google Play Games Cloud Save.</p>
-    <p>You can choose <strong>&ldquo;Continue without signing in&rdquo;</strong> instead. The game remains fully playable without signing in, with your progress stored only on your device.</p>
+    <p>Your display name and profile picture appear on your profile in Settings, and a copy is kept on your device. They are not sent to any server of ours. Signing in also allows your game progress to be backed up using Google Play Games Cloud Save.</p>
 
     <h3>Purchases</h3>
     <p>In-app purchases of Deer Crystals are processed through Google Play Billing. Payment details are handled entirely by Google. We receive only confirmation of what was purchased.</p>
 
-    <h3>Advertising Identifiers</h3>
-    <p>The game displays banner, interstitial and rewarded advertisements through Google AdMob. The advertising network may collect device advertising identifiers, approximate location, and interaction data to serve and measure advertisements, subject to your device&rsquo;s advertising settings.</p>
+    <h3>Advertising</h3>
+    <p>The game is free to play and shows advertisements through Google AdMob:</p>
+    <ul>
+      <li><strong>Banner ads</strong> in a reserved strip at the bottom of the screen. The strip appears on every screen, including while you are playing a level, and the board is sized to sit above it so it never covers the game.</li>
+      <li><strong>Full-screen ads</strong> between levels, for example after you finish or retry a level.</li>
+      <li><strong>Optional rewarded ads</strong> that you choose to watch for a bonus: getting an acorn heart back when you run out of hearts (Revive), doubling the Deer Crystals from a finished level (x2 Deer Crystal), or an extra Lucky Scratch chance.</li>
+    </ul>
+    <p>Google AdMob may collect device advertising identifiers, approximate location, and interaction data to serve and measure advertisements, subject to your device&rsquo;s advertising settings.</p>
+    <p><strong>Consent (EEA, UK and Switzerland):</strong> if you are in the European Economic Area, the United Kingdom or Switzerland, Google&rsquo;s consent form is shown before ads load, asking whether ads may be personalised. You can opt out of personalised advertising at any time through your device&rsquo;s own advertising settings, where you can also reset or delete your advertising ID.</p>
+
+    <h3>Analytics and Crash Reporting</h3>
+    <p>The Android app uses Google Analytics for Firebase to understand how the game is played, so we can improve the puzzles and fix problems. It records gameplay events such as levels started, won or lost, boosters used, rewards claimed and in-app purchases, together with an app-instance identifier, device model, operating system version, app version and approximate country. It does not record your name or email address.</p>
+    <p>The game also uses <strong>Firebase Crashlytics</strong>, which records a report when the game crashes or hits an error: the device model, operating system version, app version and a technical stack trace. These reports contain no personal details and are used only to find and fix faults.</p>
+
+    <h3>App Updates</h3>
+    <p>When the game starts it asks Google Play whether a newer version of the app is available, so it can offer you the update. This check is handled entirely by Google Play and sends us nothing about you.</p>
 
     <h2>How We Use Information</h2>
     <p>We use the information described above to:</p>
     <ul>
       <li>Save your game progress and settings on your device.</li>
       <li>Back up and sync your progress through Google Play Games Cloud Save while you are signed in.</li>
-      <li>Show your chosen name and profile picture on your in-game profile.</li>
+      <li>Show your name and profile picture (your chosen name, or your Google Play Games name and picture if you sign in) on your in-game profile.</li>
       <li>Deliver Deer Crystals that you purchase.</li>
-      <li>Display and measure advertising through Google AdMob.</li>
+      <li>Display and measure advertising through Google AdMob, and ask for your consent where required.</li>
+      <li>Understand how the game is played and improve it, using Google Analytics for Firebase.</li>
+      <li>Send reminders, such as when a daily reward is ready. Reminders are on by default and can be turned off at any time in Settings; they are scheduled entirely on your device, and Android asks for notification permission before any is shown.</li>
     </ul>
 
     <h2>Third-Party Services</h2>
-    <p>The game uses the following third-party services. Each service is governed by its own privacy policy:</p>
+    <p>The game uses the following third-party services, all provided by Google. Each is governed by Google&rsquo;s own privacy policy, which you can read at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>:</p>
     <ul>
       <li><strong>Google Play Games Services</strong> &mdash; sign-in, player profile, and Cloud Save.</li>
       <li><strong>Google Play Billing</strong> &mdash; in-app purchases.</li>
-      <li><strong>Google AdMob</strong> &mdash; Advertising.</li>
+      <li><strong>Google AdMob</strong> &mdash; advertising, including Google&rsquo;s consent form where required.</li>
+      <li><strong>Google Analytics for Firebase</strong> &mdash; gameplay analytics.</li>
+      <li><strong>Firebase Crashlytics</strong> &mdash; crash and error reporting.</li>
+      <li><strong>Google Play Core (In-App Updates)</strong> &mdash; checking whether a newer version is available.</li>
     </ul>
 
     <h2>Children&rsquo;s Privacy</h2>
@@ -104,7 +130,7 @@
     <h2>Cloud Save &amp; Progress Sync</h2>
     <p>While you are signed in, your progress is saved on your device and backed up to Google Play Games Cloud Save automatically.</p>
     <p>Playing on another device with the same Google account can restore your progress there. When progress exists on multiple devices, the device with the more advanced save is kept.</p>
-    <p>If you play offline, your progress continues to be saved on your device and will sync the next time you are online. You can also manually initiate synchronization by tapping <strong>&ldquo;Sync Now&rdquo;</strong> in Settings.</p>
+    <p>If you play offline, your progress continues to be saved on your device and will sync the next time you are online. You can also manually initiate synchronization by tapping <strong>&ldquo;Tap to sync now&rdquo;</strong> on your profile in Settings.</p>
 
     <h2>Data Retention &amp; Deletion</h2>
     <p>You can erase your game progress at any time by using <strong>&ldquo;Reset Progress&rdquo;</strong> in Settings.</p>
@@ -115,9 +141,10 @@
     <h2>Your Choices</h2>
     <p>You have the following choices:</p>
     <ul>
-      <li>You can play without signing in by choosing <strong>&ldquo;Continue without signing in.&rdquo;</strong></li>
+      <li>You can play entirely without signing in &mdash; the game never requires an account or an internet connection. You can sign in later with <strong>&ldquo;Tap to sign in with Google Play Games&rdquo;</strong> on your profile in Settings.</li>
+      <li>You can opt out of personalised advertising, and reset or delete your advertising ID, in your device&rsquo;s advertising settings.</li>
       <li>You can opt out of personalized advertising through your device&rsquo;s advertising settings.</li>
-      <li>You can turn off sound, music, vibration, and Auto-Mark in Settings.</li>
+      <li>You can turn off sound, music, vibration, and reminders in Settings.</li>
       <li>You can change your display name at any time from your profile in Settings.</li>
       <li>You can erase your game progress at any time using <strong>&ldquo;Reset Progress&rdquo;</strong> in Settings.</li>
     </ul>
@@ -150,5 +177,13 @@
   </div>
 </footer>
 
+<script>
+  /* Inside the game: email and website links open outside the game (mail app / browser). */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+    var h = a.getAttribute('href');
+    if (document.documentElement.classList.contains('embedded') && /^(mailto:|https?:)/i.test(h)) { e.preventDefault(); window.parent.postMessage({ type: 'deerdoku-open-link', url: h }, '*'); }
+  });
+</script>
 </body>
 </html>
